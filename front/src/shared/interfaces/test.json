@@ -1,0 +1,15 @@
+[
+  {
+    "firstName": "Nikoloz",
+    "lastName": "Khvedelidze",
+    "pid": 12345678910,
+    "phoneNumber": 123456789,
+    "email": "test@mail.com",
+    "password": "123456",
+    "profileImage": null,
+    "role": "ADMIN",
+    "address": null,
+    "vehicle": null,
+    "workingDays": null
+  }
+]

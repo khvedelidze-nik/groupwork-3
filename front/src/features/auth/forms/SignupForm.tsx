@@ -86,9 +86,7 @@ const SignupForm: React.FC = () => {
   };
   return (
     <StyledAuthForm onSubmit={onSubmit}>
-      <Typography>
-        <h2>Sign Up</h2>
-      </Typography>
+      <Typography variant="h5">Sign Up</Typography>
       <FormControl>
         <InputLabel id="role-select-label">Role *</InputLabel>
         <Select

@@ -11,7 +11,7 @@ import NavMenuAdmin from "../role/admin/navbar/NavMenuAdmin";
 
 const ProtectedNavbar = () => {
   //   const { user } = useAuth();
-  const user = { role: "USER" };
+  const user = { role: "ADMIN" };
   if (user && user.role === "USER")
     return <Navbar nav={<NavbarUser />} menu={<NavMenuUser />} />;
   if (user && user.role === "COURIER")

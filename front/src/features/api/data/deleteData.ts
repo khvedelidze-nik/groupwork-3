@@ -1,5 +1,5 @@
-const BASE_URL = "http://localhost:5000/api/v1";
-const API_KEY = "YXBpS2V5U2VjcmV0";
+const BASE_URL = import.meta.env.REACT_APP_API_URL;
+const API_KEY = import.meta.env.API_KEY;
 
 const deleteData = async (resource: string, id: number | string) => {
   const res = await fetch(`${BASE_URL}/resource/${resource}/${id}`, {

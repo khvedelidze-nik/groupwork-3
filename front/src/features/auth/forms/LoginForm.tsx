@@ -13,6 +13,7 @@ import {
 } from "@mui/material";
 import { StyledLink } from "../../../styles/links/StyledLink";
 import { Visibility, VisibilityOff } from "@mui/icons-material";
+import loginUser from "../../api/accounts/loginUser";
 
 const LoginForm: React.FC = () => {
   const [email, setEmail] = useState<string>("");
@@ -34,13 +35,13 @@ const LoginForm: React.FC = () => {
   const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
+    loginUser({ email: email, password: password });
+
     handleCleanup();
   };
   return (
     <StyledAuthForm onSubmit={onSubmit}>
-      <Typography>
-        <h2>Log In</h2>
-      </Typography>
+      <Typography variant="h5">Log In</Typography>
       <TextField
         variant="standard"
         type="text"

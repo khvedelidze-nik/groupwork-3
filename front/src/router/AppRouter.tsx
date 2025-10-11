@@ -4,6 +4,7 @@ import HomePage from "../features/homePage/HomePage";
 import Layout from "../components/layouts/Layout";
 import LogInPage from "../features/auth/pages/LogInPage";
 import SignUpPage from "../features/auth/pages/SignUpPage";
+import AdminDashboard from "../features/role/admin/dashboard/AdminDashboard";
 
 const AppRouter: React.FC = () => {
   return (
@@ -18,8 +19,7 @@ const AppRouter: React.FC = () => {
           <Route path="couriers"></Route>,
           <Route path="users"></Route>,
           <Route path="orders"></Route>,
-          <Route path="courier/dashboard/:pid"></Route>,
-          <Route path="courier/statistics/:pid"></Route>,
+          <Route path="admin/dashboard/" element={<AdminDashboard />}></Route>,
         ]}
       ></Route>
     </Routes>

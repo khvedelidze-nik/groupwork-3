@@ -1,5 +1,4 @@
 import { StyledDiv } from "../../styles/divs/StyledDiv";
-
 const HomePage = () => {
   return (
     <>

@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  text-align: center;
+}
+
+@font-face {
+  font-family: "ErasITC-Bold";
+  src: url("assets/fonts/ErasITC-Bold.woff2") format("woff2"),
+    url("assets/fonts/ErasITC-Bold.woff") format("woff");
+  font-style: normal;
+}
